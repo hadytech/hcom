@@ -70,5 +70,25 @@
       "AI-assisted security research"
     ],
     "uz": "Dasturchi va vibe hacker: sun'iy intellekt yordamida vositalar yaratadi va zaifliklarni topadi."
+  },
+  {
+    "slug": "abdulaziz-xonxojayev",
+    "name": "Abdulaziz Xonxo'jayev",
+    "alternateName": [
+      "Abdulaziz Xonxojayev",
+      "Abdulaziz Xonxoʻjayev"
+    ],
+    "role": "Penetration Tester",
+    "photo": "assets/images/tribe/abdulaziz-xonxojayev.webp",
+    "bio": "Penetration tester and member of the OSEC.uz offensive security tribe.",
+    "long": "Abdulaziz Xonxo'jayev is a penetration tester and a member of the OSEC.uz offensive security tribe.",
+    "experience": [
+      "Penetration Tester at OSEC.uz"
+    ],
+    "knowsAbout": [
+      "Penetration testing",
+      "Offensive security"
+    ],
+    "uz": "Penetration tester, OSEC.uz tribe a'zosi."
   }
 ]
